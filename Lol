@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Surprise Website</title>
+    <style>
+        /* This CSS block handles all the styling for the page */
+        body {
+            /* 1. Set the background to white */
+            background-color: white;
+            
+            /* 2. Ensure the body takes up the full height of the viewport */
+            height: 100vh;
+            
+            /* 3. Remove default margins */
+            margin: 0;
+            
+            /* 4. Use Flexbox to center the content */
+            display: flex;
+            justify-content: center; /* Center horizontally */
+            align-items: center;     /* Center vertically */
+            
+            /* Optional: Make the text stand out a bit */
+            font-family: Arial, sans-serif;
+            font-size: 2em;
+        }
+
+        /* Style the main message */
+        h1 {
+            color: black; /* Ensure the text is visible */
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>lol, you thought there was gonna be something?</h1>
+</body>
+</html>
